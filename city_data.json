@@ -1,0 +1,30 @@
+
+{
+    "locations": [
+        "Virar",
+        "Vasai",
+        "Nalasopara",
+        "Borivali",
+        "Mira Road",
+        "Bhayandar",
+        "Andheri",
+        "Dadar",
+        "Bandra",
+        "Churchgate"
+    ],
+
+    "roads": [
+        ["Virar", "Vasai", 8, 15],
+        ["Vasai", "Nalasopara", 6, 12],
+        ["Nalasopara", "Borivali", 20, 30],
+        ["Borivali", "Mira Road", 10, 18],
+        ["Mira Road", "Bhayandar", 5, 10],
+        ["Bhayandar", "Andheri", 18, 35],
+        ["Andheri", "Dadar", 12, 22],
+        ["Dadar", "Bandra", 7, 14],
+        ["Bandra", "Churchgate", 15, 28],
+        ["Borivali", "Andheri", 15, 25],
+        ["Vasai", "Mira Road", 17, 27],
+        ["Andheri", "Bandra", 6, 12]
+    ]
+}
